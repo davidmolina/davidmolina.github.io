@@ -4,7 +4,13 @@ layout: default
 <article class="post">
 
   <header class="post-header">
+    {% if page.release_notice %}
+      <p><strong>{{ page.release_notice | escape }}</strong></p>
+    {% endif %}
     <h1 class="post-title">{{ page.title }}</h1>
+    {% if page.release_summary %}
+      <p class="press-release-summary">{{ page.release_summary | escape }}</p>
+    {% endif %}
   </header>
 
   <div class="post-content">

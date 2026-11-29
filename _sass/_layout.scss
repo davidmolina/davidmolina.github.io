@@ -229,6 +229,24 @@ body {
     }
 }
 
+.press-release-summary {
+    max-width: 42rem;
+    margin-bottom: 0;
+    font-size: 1.125rem;
+    font-style: italic;
+}
+
+.press-release-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin-bottom: $spacing-unit;
+
+    a {
+        text-decoration: underline;
+    }
+}
+
 .post-content {
     margin-bottom: $spacing-unit;
 

@@ -1,4 +1,4 @@
-<footer class="site-footer">
+<footer class="site-footer"{% if page.lang == "es" %} lang="en"{% endif %}>
 
   <div class="wrapper">
 
@@ -16,6 +16,12 @@
           <a href="{{ "/writing/" | relative_url }}">Writing</a>
           <a href="{{ "/now/" | relative_url }}">Now</a>
           <a href="{{ "/book/" | relative_url }}">Book</a>
+          <a href="{{ "/press/" | relative_url }}">Press &amp; Media</a>
+          <a href="{{ "/press-release/" | relative_url }}">Press Releases</a>
+          {% assign media_kit = site.pages | where: "url", "/media-kit/" | first %}
+          {% if media_kit %}
+            <a href="{{ media_kit.url | relative_url }}">Media Kit</a>
+          {% endif %}
           <a href="{{ "/speaking/" | relative_url }}">Speaking</a>
           <a href="https://molinas.consulting/" target="_blank" rel="noopener noreferrer">Business Sales</a>
           <a href="{{ "/feed.xml" | relative_url }}">RSS</a>

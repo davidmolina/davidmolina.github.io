@@ -1,0 +1,12 @@
+{%- if page.lang == "es" -%}
+  {%- assign placeholder = "[FECHA DE PUBLICACIÓN]" -%}
+  {%- if page.date -%}
+    {%- assign months = "enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre" | split: "," -%}
+    {%- assign month_index = page.date | date: "%-m" | minus: 1 -%}
+    {%- capture display_date -%}{{ page.date | date: "%-d" }} de {{ months[month_index] }} de {{ page.date | date: "%Y" }}{%- endcapture -%}
+  {%- endif -%}
+{%- else -%}
+  {%- assign placeholder = "[PUBLICATION DATE]" -%}
+  {%- assign display_date = page.date | date: "%B %-d, %Y" -%}
+{%- endif -%}
+<strong>{{ page.dateline | escape }} — {% if page.date %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ display_date }}</time>{% else %}{{ placeholder }}{% endif %}</strong>
