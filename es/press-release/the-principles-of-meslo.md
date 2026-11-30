@@ -13,7 +13,7 @@ permalink: /es/press-release/the-principles-of-meslo/
 translation_url: /press-release/the-principles-of-meslo/
 date: 2026-12-01
 dateline: "SEATTLE, WASHINGTON"
-published: true
+published: false
 ---
 
 {% include press-release-dateline.html %} — David Molina, empresario mexicanoamericano, excapitán del Ejército de Estados Unidos y escritor, anuncia la publicación y ampliación de la distribución de [*The Principles of MESLO: The Art & Science of an Estimate*](https://principlesofmeslo.com/), editado por Luminare Press.
@@ -54,7 +54,7 @@ El 17 de noviembre de 2026, Molina participó en un encuentro y charla organizad
 
 Estos esfuerzos forman parte de una iniciativa más amplia para acercar la educación empresarial práctica a quienes quizá no tengan acceso a programas tradicionales de desarrollo para contratistas o a una formación empresarial formal.
 
-La iniciativa educativa MESLO prevé incorporar herramientas prácticas para estimar costos, recursos educativos bilingües, talleres y una plataforma de educación continua en línea.
+A través de sus publicaciones, conferencias y talleres educativos, Molina busca brindar a estudiantes, trabajadores de oficios especializados, emprendedores y empresarios los conocimientos prácticos necesarios para construir empresas rentables y sostenibles.
 
 También se está preparando una edición del libro en español para ampliar el acceso a la educación empresarial en las comunidades hispanohablantes.
 
@@ -66,7 +66,7 @@ La iniciativa se rige por tres principios:
 
 *The Principles of MESLO: The Art & Science of an Estimate* está disponible en inglés en formatos de tapa blanda, tapa dura, libro electrónico y audiolibro.
 
-Para consultar la disponibilidad del libro, los recursos educativos y los próximos programas, visite [principlesofmeslo.com](https://principlesofmeslo.com/).
+Para consultar la disponibilidad del libro y los recursos educativos, visite [principlesofmeslo.com](https://principlesofmeslo.com/).
 
 ## Acerca del autor
 

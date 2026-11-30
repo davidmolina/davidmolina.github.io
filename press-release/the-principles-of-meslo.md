@@ -13,7 +13,7 @@ permalink: /press-release/the-principles-of-meslo/
 translation_url: /es/press-release/the-principles-of-meslo/
 date: 2026-12-01
 dateline: "SEATTLE, WASHINGTON"
-published: true
+published: false
 ---
 
 {% include press-release-dateline.html %} — Mexican-American entrepreneur, former U.S. Army Captain, and author David Molina announces the publication and expanded distribution of [*The Principles of MESLO: The Art & Science of an Estimate*](https://principlesofmeslo.com/), published by Luminare Press.
@@ -54,7 +54,7 @@ On November 17, 2026, Molina participated in a Happy Hour & Fireside Chat hosted
 
 These efforts are part of a broader educational initiative designed to make practical business education more accessible to individuals who may not have access to traditional contractor development programs or formal business education.
 
-The MESLO educational ecosystem is being developed to include practical estimating tools, bilingual educational resources, workshops, and an online continuing education platform.
+Through his writing, speaking engagements, and educational workshops, Molina seeks to equip students, skilled tradespeople, entrepreneurs, and business owners with the practical knowledge necessary to build profitable and sustainable enterprises.
 
 A Spanish-language edition of the book is also in development, further supporting access to business education within Spanish-speaking communities.
 
@@ -66,7 +66,7 @@ The initiative is guided by three foundational principles:
 
 *The Principles of MESLO: The Art & Science of an Estimate* is available in English in paperback, hardcover, eBook, and audiobook formats.
 
-For book availability, educational resources, and upcoming programs, visit [principlesofmeslo.com](https://principlesofmeslo.com/).
+For book availability and educational resources, visit [principlesofmeslo.com](https://principlesofmeslo.com/).
 
 ## About the Author
 
