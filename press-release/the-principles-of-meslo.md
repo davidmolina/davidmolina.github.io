@@ -13,7 +13,7 @@ permalink: /press-release/the-principles-of-meslo/
 translation_url: /es/press-release/the-principles-of-meslo/
 date: 2026-12-01
 dateline: "SEATTLE, WASHINGTON"
-published: false
+published: true
 ---
 
 {% include press-release-dateline.html %} — Mexican-American entrepreneur, former U.S. Army Captain, and author David Molina announces the publication and expanded distribution of [*The Principles of MESLO: The Art & Science of an Estimate*](https://principlesofmeslo.com/), published by Luminare Press.

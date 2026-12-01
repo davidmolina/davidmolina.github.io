@@ -13,7 +13,7 @@ permalink: /es/press-release/the-principles-of-meslo/
 translation_url: /press-release/the-principles-of-meslo/
 date: 2026-12-01
 dateline: "SEATTLE, WASHINGTON"
-published: false
+published: true
 ---
 
 {% include press-release-dateline.html %} — David Molina, empresario mexicanoamericano, excapitán del Ejército de Estados Unidos y escritor, anuncia la publicación y ampliación de la distribución de [*The Principles of MESLO: The Art & Science of an Estimate*](https://principlesofmeslo.com/), editado por Luminare Press.

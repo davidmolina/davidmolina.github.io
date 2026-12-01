@@ -4,7 +4,7 @@ title: Media Kit
 description: English and Spanish biographies and press releases, media contact information, and speaking inquiries for David Molina, author of The Principles of MESLO.
 author: "David Molina"
 permalink: /media-kit/
-published: false
+published: true
 ---
 
 ## Author Biographies
