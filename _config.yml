@@ -30,6 +30,8 @@ github_username: davidmolina
 timezone: America/Los_Angeles
 markdown: kramdown
 branch: master
+exclude:
+  - docs/media-preservation.md
 
 defaults:
   -

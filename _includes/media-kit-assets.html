@@ -1,0 +1,71 @@
+{% for group in site.data.media_kit.asset_groups %}
+  {% assign asset_directory = group.directory | prepend: "/img/media-kit/" | append: "/" %}
+  {% capture approved_assets %}
+    {% assign candidates = group.assets | where: "approved", true %}
+    {% for asset in candidates %}
+      {% assign alt = asset.alt | default: "" | strip %}
+      {% assign caption = asset.caption | default: "" | strip %}
+      {% assign preview_url = asset.preview_url | default: "" | strip %}
+      {% assign preview_scheme = preview_url | slice: 0, 8 %}
+      {% capture original_links %}
+        {% if preview_scheme == "https://" %}
+          {% for original in asset.originals %}
+            {% assign url = original.url | default: "" | strip %}
+            {% assign scheme = url | slice: 0, 8 %}
+            {% assign format = original.format | default: "" | strip | upcase %}
+            {% if scheme == "https://" and format != empty %}
+              {% assign default_label = format | prepend: "Original " %}
+              {% assign original_label = original.label | default: "" | strip | default: default_label %}
+              <li><a href="{{ url | escape }}" aria-label="{{ original_label | escape }}: {{ caption | escape }}">{{ original_label | escape }}</a></li>
+            {% endif %}
+          {% endfor %}
+        {% elsif preview_url == empty %}
+          {% assign preview_path = asset.preview | prepend: asset_directory %}
+          {% assign original_path = asset.original | prepend: asset_directory %}
+          {% assign preview_file = site.static_files | where: "path", preview_path | first %}
+          {% assign original_file = site.static_files | where: "path", original_path | first %}
+          {% if preview_file and original_file %}
+            {% assign preview_url = preview_path | relative_url %}
+            <li><a href="{{ original_path | relative_url }}" aria-label="Download high-resolution image: {{ caption | escape }}" download>Download high-resolution image</a></li>
+          {% endif %}
+        {% endif %}
+      {% endcapture %}
+      {% assign original_links = original_links | strip %}
+      {% if original_links != empty and alt != empty and caption != empty and asset.width and asset.height %}
+        <figure class="media-kit-asset{% if asset.compact %} media-kit-asset--compact{% endif %}">
+          <img src="{{ preview_url | escape }}" alt="{{ alt | escape }}" width="{{ asset.width | escape }}" height="{{ asset.height | escape }}" loading="lazy" decoding="async">
+          <figcaption>
+            {{ caption | escape }}
+            {% if asset.credit %}<span>Credit: {{ asset.credit | escape }}</span>{% endif %}
+            <ul>{{ original_links }}</ul>
+          </figcaption>
+        </figure>
+      {% endif %}
+    {% endfor %}
+  {% endcapture %}
+  {% assign approved_assets = approved_assets | strip %}
+  {% if approved_assets != empty %}
+<section>
+  <h2>{{ group.title | escape }}</h2>
+  <div class="media-kit-assets">{{ approved_assets }}</div>
+</section>
+  {% endif %}
+{% endfor %}
+
+{% capture approved_downloads %}
+  {% assign candidates = site.data.media_kit.downloads | where: "approved", true %}
+  {% for item in candidates %}
+    {% assign file = site.static_files | where: "path", item.path | first %}
+    {% assign label = item.label | default: "" | strip %}
+    {% if file and label != empty %}
+      <li><a href="{{ item.path | relative_url }}" download>{{ label | escape }}</a></li>
+    {% endif %}
+  {% endfor %}
+{% endcapture %}
+{% assign approved_downloads = approved_downloads | strip %}
+{% if approved_downloads != empty %}
+<section>
+  <h2>Media Downloads</h2>
+  <ul>{{ approved_downloads }}</ul>
+</section>
+{% endif %}

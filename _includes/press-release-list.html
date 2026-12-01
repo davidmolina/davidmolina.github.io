@@ -1,0 +1,38 @@
+{% assign releases = site.pages | where: "layout", "press-release" | sort: "date" | reverse %}
+{% if releases.size > 0 %}
+<ul>
+  {% for release in releases %}
+    {% assign translation = nil %}
+    {% if release.translation_url %}
+      {% assign translation = releases | where: "url", release.translation_url | first %}
+    {% endif %}
+    {% if release.lang == "es" and translation.lang == "en" %}
+      {% continue %}
+    {% endif %}
+    <li>
+      <p>
+        <strong lang="{{ release.lang | default: 'en' | escape }}">{{ release.title | escape }}</strong>
+        {% if release.date %}
+          <time datetime="{{ release.date | date: '%Y-%m-%d' }}">{{ release.date | date: "%B %-d, %Y" }}</time>
+        {% endif %}
+      </p>
+      {% if release.release_summary %}
+        <p lang="{{ release.lang | default: 'en' | escape }}">{{ release.release_summary | escape }}</p>
+      {% endif %}
+      <p>
+        {% if release.lang == "es" %}
+          <a href="{{ release.url | relative_url }}" lang="es" hreflang="es">Leer en español</a>
+        {% else %}
+          <a href="{{ release.url | relative_url }}" lang="en" hreflang="en">Read in English</a>
+          {% if translation.lang == "es" %}
+            <span aria-hidden="true">|</span>
+            <a href="{{ translation.url | relative_url }}" lang="es" hreflang="es">Leer en español</a>
+          {% endif %}
+        {% endif %}
+      </p>
+    </li>
+  {% endfor %}
+</ul>
+{% elsif include.show_empty_state %}
+<p>For interviews and coverage, visit <a href="{{ "/press/" | relative_url }}">Press &amp; Media</a>. For information about the book, explore <a href="{{ "/book/" | relative_url }}"><em>The Principles of MESLO</em></a>.</p>
+{% endif %}

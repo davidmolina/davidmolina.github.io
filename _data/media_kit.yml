@@ -1,0 +1,74 @@
+# Add the author-supplied public HTTPS object URLs after verifying access.
+# Use one entry per headshot, flat cover, or 3D rendering. Each entry needs
+# approved: true, preview_url, width and height (of the preview), alt, caption,
+# and originals with a url and format for each available JPG, PNG, or PDF.
+# Use label to distinguish variants that share the same format.
+# Set compact: true for the small 3D rendering. Include credit where applicable.
+# Existing repository-hosted entries use preview and original filenames
+# relative to img/media-kit/<directory>/.
+asset_groups:
+  - title: Author Portraits
+    directory: author
+    assets:
+      - approved: true
+        preview_url: https://davidmolina.s3.us-west-2.amazonaws.com/david_molina_formal_headshot.jpg
+        width: 1024
+        height: 1280
+        alt: Formal headshot of David Molina
+        caption: David Molina, author of The Principles of MESLO
+        originals:
+          - url: https://davidmolina.s3.us-west-2.amazonaws.com/david_molina_formal_headshot.jpg
+            format: JPG
+            label: Headshot JPG (1024 × 1280)
+  - title: Book Covers
+    directory: books
+    assets:
+      - approved: true
+        preview_url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-cover-72dpi.jpg
+        width: 396
+        height: 612
+        alt: Front cover of The Principles of MESLO by David Molina
+        caption: The Principles of MESLO front cover
+        originals:
+          - url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-cover-300dpi.jpg
+            format: JPG
+            label: Front cover JPG (300 dpi)
+          - url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-cover-300dpi.pdf
+            format: PDF
+            label: Front cover PDF (300 dpi)
+          - url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-cover-150dpi.jpg
+            format: JPG
+            label: Front cover JPG (150 dpi)
+          - url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-cover-72dpi.jpg
+            format: JPG
+            label: Front cover JPG (72 dpi)
+          - url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-full-cover.jpg
+            format: JPG
+            label: Full cover JPG (3512 × 2550)
+      - approved: true
+        compact: true
+        preview_url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-3d-small.png
+        width: 492
+        height: 831
+        alt: Three-dimensional rendering of The Principles of MESLO
+        caption: The Principles of MESLO 3D rendering
+        originals:
+          - url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-3d-large.png
+            format: PNG
+            label: 3D rendering PNG (1575 × 2662)
+          - url: https://davidmolina.s3.us-west-2.amazonaws.com/the-principles-of-meslo-3d-small.png
+            format: PNG
+            label: 3D rendering PNG (492 × 831)
+  - title: Speaking and Workshops
+    directory: speaking
+    assets: []
+  - title: Military Service
+    directory: military
+    assets: []
+
+# Add an approved: true entry with a path and descriptive label for each
+# finished release PDF and the reusable ZIP. Keep working exports private.
+# Put finished files under /media-kit/downloads/. The ZIP should contain
+# both release PDFs, English and Spanish bios, cleared original photos,
+# the official cover, and a contact sheet pointing to public contact routes.
+downloads: []

@@ -1,0 +1,31 @@
+---
+layout: page
+---
+
+{% if page.lang == "es" %}
+  {% assign archive_label = "Comunicados (en inglés)" %}
+  {% assign translation_label = "Read in English" %}
+  {% assign navigation_label = "Navegación del comunicado" %}
+  {% assign date_format = "%d/%m/%Y" %}
+{% else %}
+  {% assign archive_label = "Press release archive" %}
+  {% assign translation_label = "Leer en español" %}
+  {% assign navigation_label = "Press release navigation" %}
+  {% assign date_format = "%B %-d, %Y" %}
+{% endif %}
+
+<nav class="press-release-nav" aria-label="{{ navigation_label }}">
+  <a href="{{ "/press-release/" | relative_url }}">{{ archive_label }}</a>
+  {% if page.translation_url %}
+    {% assign translation = site.pages | where: "url", page.translation_url | first %}
+    {% if translation %}
+      <a href="{{ translation.url | relative_url }}" lang="{{ translation.lang | escape }}" hreflang="{{ translation.lang | escape }}">{{ translation_label }}</a>
+    {% endif %}
+  {% endif %}
+</nav>
+
+{% if page.date and page.dateline == nil %}
+  <p><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: date_format }}</time></p>
+{% endif %}
+
+{{ content }}

@@ -23,4 +23,12 @@
   {% else %}
     {% seo %}
   {% endif %}
+
+  {% if page.translation_url %}
+    {% assign translation = site.pages | where: "url", page.translation_url | first %}
+    {% if translation %}
+      <link rel="alternate" hreflang="{{ page.lang | escape }}" href="{{ page.url | absolute_url }}" />
+      <link rel="alternate" hreflang="{{ translation.lang | escape }}" href="{{ translation.url | absolute_url }}" />
+    {% endif %}
+  {% endif %}
 </head>
