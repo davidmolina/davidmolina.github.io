@@ -4,10 +4,3 @@
 
 [functions]
   directory = "netlify/functions"
-
-# Temporary corporate website redirect
-[[redirects]]
-  from = "/*"
-  to = "https://davidcmolina.com/"
-  status = 302
-  force = true
