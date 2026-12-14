@@ -32,6 +32,7 @@ markdown: kramdown
 branch: master
 exclude:
   - docs/media-preservation.md
+  - docs/commercial-real-estate-feed.md
 
 defaults:
   -
